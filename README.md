@@ -1,3 +1,8 @@
+ Description
+Projet de test et d'apprentissage autour de **Jenkins** et de l'intégration continue (CI/CD).
+Ce dépôt sert à expérimenter la configuration de pipelines Jenkins, l'automatisation des builds
+et le déploiement continu.
+
 <img width="955" height="431" alt="Screenshot 2026-12-19 124359" src="https://github.com/user-attachments/assets/d432f5da-2094-4768-88f5-cce4d900a510" />
 <img width="659" height="326" alt="Screenshot 2026-12-18 213044" src="https://github.com/user-attachments/assets/44388c53-0778-4937-9ede-28bcf0019ff9" />
 <img width="679" height="163" alt="Screenshot 2026-12-18 213008" src="https://github.com/user-attachments/assets/f6756309-3865-4e5d-8011-62eb43550807" />
