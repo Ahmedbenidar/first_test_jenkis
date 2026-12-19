@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class HelloController {
     @GetMapping
     public String hello(){
-        return "  jdjsd jj fios  j frh  j:)";
+        return "  jdjsd jj fos  j frh  j:)";
     }
 
     @GetMapping("/user")
